@@ -2,7 +2,7 @@ import requests
 from bs4 import BeautifulSoup
 
 
-target_url = input("Enter the url to crawl: ")
+target_url = input("Enter the url to crawl: ") # like "https://www.google.com"
 foundList = []
 
 def make_request(url):
